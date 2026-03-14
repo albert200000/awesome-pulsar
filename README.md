@@ -16,7 +16,6 @@ A curated list of delightful Pulsar editor packages and resources. For more awes
     - [Key-bindings](#key-bindings)
   - [Editing Enhancement](#editing-enhancement)
     - [Indentation/Formatting](#indentationformatting)
-    - [Symbols / Tokens](#symbols--tokens)
     - [Quotes & Parenthesis & Delimiters Handling](#quotes--parenthesis--delimiters-handling)
   - [Programming](#programming)
     - [Completion](#completion)
@@ -109,6 +108,7 @@ A curated list of delightful Pulsar editor packages and resources. For more awes
 ### Navigation
 
 - [bookmarks](https://packages.pulsar-edit.dev/packages/bookmarks) - `[built-in]` Can mark lines, then jump back to them.
+- [symbols-view](https://packages.pulsar-edit.dev/packages/symbols-view) - `[built-in]` Jump to a function/method in the current editor or in the project.
 - [advanced-open-file](https://packages.pulsar-edit.dev/packages/advanced-open-file) - Open and create files and directories easily. Type in a path (with autocomplete) and view directory contents.
 - [center-line](https://packages.pulsar-edit.dev/packages/center-line) - Cycles cursor between center, top, and bottom of screen.
 - [cursor-history](https://packages.pulsar-edit.dev/packages/cursor-history) - Navigate cursor position history.
@@ -132,10 +132,6 @@ A curated list of delightful Pulsar editor packages and resources. For more awes
 
 - [indent-detective](https://packages.pulsar-edit.dev/packages/indent-detective) - Detect indentation settings in the active editor.
 - [atom-beautify](https://packages.pulsar-edit.dev/packages/atom-beautify) - Beautify HTML, CSS, JavaScript, PHP, Python, Ruby, Java, C, C++, C#, Objective-C, CoffeeScript, TypeScript, Coldfusion, SQL, and more.
-
-### Symbols / Tokens
-
-- [symbols-view](https://packages.pulsar-edit.dev/packages/symbols-view) - `[built-in]` Jump to a function/method in the current editor or in the project.
 
 ### Quotes & Parenthesis & Delimiters Handling
 
