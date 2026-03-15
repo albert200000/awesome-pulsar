@@ -241,7 +241,8 @@ A curated list of delightful Pulsar editor packages and resources. For more awes
 
 ### D
 
-- [ide-dlang](https://packages.pulsar-edit.dev/packages/ide-dlang) - `[archived]` D language support (UNMAINTAINED). Syntax highlighting and IDE.
+- [ide-d](https://packages.pulsar-edit.dev/packages/ide-d) - D language and IDE support.
+- [ide-dlang](https://packages.pulsar-edit.dev/packages/ide-dlang) - `[archived]` D language support (UNMAINTAINED).
 
 ### Haskell
 
