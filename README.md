@@ -103,7 +103,7 @@ A curated list of delightful Pulsar editor packages and resources. For more awes
 - [minimap](https://packages.pulsar-edit.dev/packages/minimap) - A preview of the full source code.
   - [minimap-cursorline](https://packages.pulsar-edit.dev/packages/minimap-cursorline) - Displays cursorline in the minimap.
   - [minimap-find-and-replace](https://packages.pulsar-edit.dev/packages/minimap-find-and-replace) - Minimap bindings for the find and replace package.
-- [svg-preview](https://packages.pulsar-edit.dev/packages/svg-preview) - `[archived]` Live SVG preview
+- [svg-preview](https://packages.pulsar-edit.dev/packages/svg-preview) - `[archived]` Live SVG preview.
 
 ### Navigation
 
@@ -222,8 +222,9 @@ A curated list of delightful Pulsar editor packages and resources. For more awes
 ### PHP
 
 - [language-php](https://packages.pulsar-edit.dev/packages/language-php) - `[built-in]` PHP syntax highlighting and snippets.
-- [ide-intelephense-updated](https://packages.pulsar-edit.dev/packages/ide-intelephense-updated) - PHP language support powered by Intelephense.
+- [ide-phpactor](https://packages.pulsar-edit.dev/packages/ide-phpactor) - PHP language support powered by phpactor.
 - [php-ide-serenata](https://packages.pulsar-edit.dev/packages/php-ide-serenata) - PHP language support for Pulsar-IDE via the Serenata server.
+- [ide-intelephense-updated](https://packages.pulsar-edit.dev/packages/ide-intelephense-updated) - PHP language support powered by Intelephense.
 
 ### Perl
 
