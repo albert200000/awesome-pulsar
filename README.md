@@ -25,6 +25,7 @@ A curated list of delightful Pulsar editor packages and resources. For more awes
     - [C#](#c)
     - [Clojure](#clojure)
     - [CoffeeScript](#coffeescript)
+    - [Common Lisp](#common-lisp)
     - [D](#d)
     - [Elixir](#elixir)
     - [Erlang](#erlang)
@@ -174,6 +175,13 @@ A curated list of delightful Pulsar editor packages and resources. For more awes
 
 - [language-coffee-script](https://packages.pulsar-edit.dev/packages/language-coffee-script) - `[built-in]` CoffeeScript syntax highlighting and snippets.
 - [linter-coffeelint](https://packages.pulsar-edit.dev/packages/linter-coffeelint) - `[archived]` Lint CoffeeScript on the fly, using coffeelint.
+
+### Common Lisp
+
+- [language-lisp](https://github.com/enriquefernandez/language-lisp) - Lisp syntax highlighting and snippets.
+- [pulsar-ide-common-lisp](https://github.com/albert200000/pulsar-ide-common-lisp) - Common Lisp language support for Atom-IDE, powered by the sextant language server.
+- [lisp-paredit](https://github.com/neil-lindquist/lisp-paredit) - Lisp Paredit provides paredit style functionality for the Pulsar text editor. It also features basic syntax checking, syntax error highlighting and a strict mode.
+- [slima](https://github.com/neil-lindquist/slima) - Superior Lisp Interactive Mode for Pulsar.
 
 ### D
 
